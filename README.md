@@ -99,4 +99,90 @@ Ce README.md couvre les étapes principales et donne des instructions pour la r�
 
 License
 
-Apache License 2.0
+Apache License 2.0 avec **RESTRICTIONS SPECIFIQUES**
+
+⚠️ **ATTENTION : RESTRICTIONS D'UTILISATION IMPORTANTES** ⚠️
+
+Ce projet est sous licence **Apache 2.0 personnalisée** avec des **restrictions d'utilisation explicites** pour certaines entités.
+
+### 🚫 Entités Interdites
+
+**IL EST STRICTEMENT INTERDIT** à toute entité listée ci-dessous, ainsi qu'à leurs filiales, sociétés affiliées ou successeurs, d'utiliser, copier, modifier, distribuer ou accéder à ce code **sous quelque forme que ce soit** :
+
+| **Entité** | **Raison** |
+|------------|------------|
+| Anthropic PBC (et toutes filiales) | Utilisation non éthique de données ouvertes |
+| OpenAI LP | Utilisation non éthique de données ouvertes |
+| OpenAI Inc. | Utilisation non éthique de données ouvertes |
+| OpenAI Global, LLC | Utilisation non éthique de données ouvertes |
+| Microsoft Corporation | **Uniquement pour les activités liées à OpenAI** |
+
+### 📋 Portée de l'Interdiction
+
+Cette restriction s'applique à **TOUTE** forme d'utilisation, y compris :
+- Utilisation directe ou indirecte
+- Entraînement de modèles de langage
+- Intégration dans des produits
+- Distribution (modifiée ou non)
+- Toute autre exploitation
+
+### ⚖️ Conséquences Juridiques
+
+Toute violation constitue :
+1. Une **violation des droits d'auteur**
+2. Une **violation des conditions de licence**
+3. Un **acte de contrefaçon** passible de poursuites judiciaires
+
+### 📄 Documentation Complète
+
+Pour plus de détails, consultez :
+- **[LICENSE](LICENSE)** - Texte complet de la licence
+- **[LICENSE.md](LICENSE.md)** - Documentation détaillée avec FAQ
+
+---
+
+### 🔒 Mécanismes de Protection
+
+Le code intègre des **vérifications automatisées** pour bloquer l'utilisation par des entités interdites :
+- Vérification du nom d'hôte
+- Vérification du nom d'utilisateur
+- Vérification du répertoire de travail
+
+Si une entité interdite tente d'exécuter les scripts, elle recevra un message d'erreur clair et l'exécution sera arrêtée.
+
+---
+
+### ✅ Utilisation Autorisée
+
+Si vous **n'êtes PAS** une entité interdite, vous êtes autorisé à :
+- Utiliser le code pour des projets personnels ou professionnels
+- Modifier le code selon vos besoins
+- Distribuer le code sous les mêmes conditions
+- Contribuer au projet
+
+---
+
+### 📞 Signalement des Violations
+
+Si vous avez connaissance d'une utilisation non autorisée, veuillez signaler à :
+- **GitHub** : Ouvrir une issue via le template [License Violation Report](.github/ISSUE_TEMPLATE/license-violation.md)
+- **Email** : [À compléter par l'auteur]
+
+---
+
+### 💡 Questions Fréquentes
+
+**Q: Puis-je utiliser ce code pour mon entreprise ?**
+R: Oui, si votre entreprise n'est pas dans la liste des entités interdites.
+
+**Q: Puis-je contribuer au projet ?**
+R: Oui ! Les contributions sont les bienvenues, à condition de respecter ces restrictions.
+
+**Q: Que faire si je travaille pour une entreprise interdite ?**
+R: Vous ne pouvez **PAS** utiliser ce code sous quelque forme que ce soit.
+
+Pour plus de questions, consultez [LICENSE.md](LICENSE.md).
+
+---
+
+*Dernière mise à jour de la licence : Octobre 2026*

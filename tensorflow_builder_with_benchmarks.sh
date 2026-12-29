@@ -1,5 +1,106 @@
-
 #!/bin/bash
+
+# =============================================================================
+# VERIFICATION DES RESTRICTIONS DE LICENCE
+# Ce projet est sous licence avec restrictions pour certaines entites.
+# Voir LICENSE et LICENSE.md pour plus de details.
+# =============================================================================
+
+# Fonction pour verifier les entites interdites
+check_restricted_usage() {
+    echo -e "\033[1mChecking license restrictions...\033[0m"
+    
+    # Liste des entites interdites (en minuscules pour la comparaison)
+    local restricted_entities=("anthropic" "openai" "microsoft")
+    
+    # Vérifier le nom d'hote
+    local hostname=$(hostname -f 2>/dev/null | tr '[:upper:]' '[:lower:]')
+    if [[ -z "$hostname" ]]; then
+        hostname=$(hostname 2>/dev/null | tr '[:upper:]' '[:lower:]')
+    fi
+    
+    for entity in "${restricted_entities[@]}"; do
+        if [[ "$hostname" == *"$entity"* ]]; then
+            echo -e "\033[31m"
+            echo "================================================================================"
+            echo "                    ERROR: LICENSE RESTRICTION VIOLATION"
+            echo "================================================================================"
+            echo ""
+            echo "  This software is EXPLICITLY PROHIBITED for use by:"
+            echo "    - Anthropic PBC and all affiliates"
+            echo "    - OpenAI LP, OpenAI Inc. and all affiliates"
+            echo "    - Microsoft Corporation (for OpenAI-related activities)"
+            echo ""
+            echo "  Hostname '$hostname' suggests you may be affiliated with"
+            echo "  a restricted entity."
+            echo ""
+            echo "  See LICENSE and LICENSE.md for full license terms."
+            echo "  https://github.com/viking76/TensorFlow_Ubuntu_24.04_AVX2_Build"
+            echo "================================================================================"
+            echo -e "\033[0m"
+            exit 1
+        fi
+    done
+    
+    # Vérifier le nom d'utilisateur
+    for env_var in USER LOGNAME; do
+        if [[ -n "${!env_var}" ]]; then
+            local username=$(echo "${!env_var}" | tr '[:upper:]' '[:lower:]')
+            for entity in "${restricted_entities[@]}"; do
+                if [[ "$username" == *"$entity"* ]]; then
+                    echo -e "\033[31m"
+                    echo "================================================================================"
+                    echo "                    ERROR: LICENSE RESTRICTION VIOLATION"
+                    echo "================================================================================"
+                    echo ""
+                    echo "  This software is EXPLICITLY PROHIBITED for use by:"
+                    echo "    - Anthropic PBC and all affiliates"
+                    echo "    - OpenAI LP, OpenAI Inc. and all affiliates"
+                    echo "    - Microsoft Corporation (for OpenAI-related activities)"
+                    echo ""
+                    echo "  Username '$username' suggests you may be affiliated with"
+                    echo "  a restricted entity."
+                    echo ""
+                    echo "  See LICENSE and LICENSE.md for full license terms."
+                    echo "  https://github.com/viking76/TensorFlow_Ubuntu_24.04_AVX2_Build"
+                    echo "================================================================================"
+                    echo -e "\033[0m"
+                    exit 1
+                fi
+            done
+        fi
+    done
+    
+    # Vérifier le répertoire de travail
+    local pwd_path=$(pwd | tr '[:upper:]' '[:lower:]')
+    for entity in "${restricted_entities[@]}"; do
+        if [[ "$pwd_path" == *"$entity"* ]]; then
+            echo -e "\033[31m"
+            echo "================================================================================"
+            echo "                    ERROR: LICENSE RESTRICTION VIOLATION"
+            echo "================================================================================"
+            echo ""
+            echo "  This software is EXPLICITLY PROHIBITED for use by:"
+            echo "    - Anthropic PBC and all affiliates"
+            echo "    - OpenAI LP, OpenAI Inc. and all affiliates"
+            echo "    - Microsoft Corporation (for OpenAI-related activities)"
+            echo ""
+            echo "  Working directory '$pwd_path' suggests you may be"
+            echo "  affiliated with a restricted entity."
+            echo ""
+            echo "  See LICENSE and LICENSE.md for full license terms."
+            echo "  https://github.com/viking76/TensorFlow_Ubuntu_24.04_AVX2_Build"
+            echo "================================================================================"
+            echo -e "\033[0m"
+            exit 1
+        fi
+    done
+    
+    echo -e "\033[32m✓ License restrictions check passed\033[0m"
+}
+
+# Exécuter la vérification avant toute autre operation
+check_restricted_usage
 
 # Configuration des versions
 TF_VERSION="2.19.0"                 # Version TensorFlow souhaitée

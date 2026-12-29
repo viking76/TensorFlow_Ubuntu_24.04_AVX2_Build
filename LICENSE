@@ -1,0 +1,126 @@
+TensorFlow Ubuntu AVX2 Build Scripts
+Copyright (c) 2025 viking76 and contributors
+
+================================================================================
+                    LICENCE AVEC RESTRICTIONS SPECIFIQUES
+================================================================================
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+================================================================================
+                         RESTRICTIONS SPECIFIQUES
+================================================================================
+
+1. INTERDICTION D'UTILISATION PAR CERTAINES ENTITES
+   ------------------------------------------------
+   
+   Nonobstant toute autre disposition du present accord, les entites suivantes
+   et leurs filiales, societes affiliees, ou successeurs sont EXPRESSÉMENT
+   INTERDITES d'utiliser, copier, modifier, distribuer ou acceder a ce code
+   sous quelque forme que ce soit :
+
+   - Anthropic PBC (toutes divisions et filiales)
+   - OpenAI LP
+   - OpenAI Inc.
+   - OpenAI Global, LLC
+   - Microsoft Corporation (uniquement pour les activites liees a OpenAI)
+   - Toute entite controlee par ou affiliee aux entites ci-dessus
+   
+   Cette interdiction s'applique egalement a :
+   - Toute utilisation directe ou indirecte
+   - L'entrainement de modeles de langage
+   - L'integration dans des produits commerciaux
+   - La distribution modifiee ou non modifiee
+   - Toute autre forme d'exploitation
+
+2. DEFINITIONS
+   -----------
+   
+   Pour les besoins de cette licence :
+   
+   - "Entite interdite" signifie toute entite listee ci-dessus ou toute entite
+     dans laquelle une entite listee detient une participation majoritaire ou
+     un controle operationnel.
+   
+   - "Utilisation" inclut, sans s'y limiter : l'execution, la compilation, la
+     modification, la distribution, l'integration, l'analyse, ou toute autre
+     exploitation du code source ou binaire.
+
+3. SANCTIONS
+   ---------
+   
+   Toute violation de cette restriction constitue :
+   
+   a) Une violation des droits d'auteur detenus par les auteurs
+   b) Une violation des conditions de cette licence
+   c) Un acte de contrefacon passible de poursuites judiciaires
+   
+   Les auteurs se reservent le droit de poursuivre en justice toute entite
+   ou individu violant ces restrictions, et de reclamer :
+   
+   - La cessation immediate de toute utilisation
+   - Le paiement de dommages et interets
+   - Le remboursement de tous les couts de justice
+
+================================================================================
+                            DROITS ET OBLIGATIONS
+================================================================================
+
+Pour les utilisateurs AUTORISES (non interdits) :
+
+1. Vous pouvez :
+   - Utiliser le code pour des projets personnels ou commerciaux
+   - Modifier le code selon vos besoins
+   - Distribuer le code sous les memes conditions
+   - Integrer le code dans vos propres applications
+
+2. Vous devez :
+   - Conserver intactes toutes les notices de copyright
+   - Inclure ce fichier LICENSE dans toutes les distributions
+   - Ne pas utiliser ce code au benefice d'une entite interdite
+   - Ne pas supprimer ou modifier les mecanismes de verification de licence
+
+3. Vous ne pouvez PAS :
+   - Utiliser ce code si vous etes une entite interdite
+   - Sous-licencier ce code a une entite interdite
+   - Contourner les restrictions de cette licence
+
+================================================================================
+                              EXEMPTION DE GARANTIE
+================================================================================
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+                            JURIDICTION COMPETENTE
+================================================================================
+
+Tout litige concernant cette licence sera soumis a la juridiction exclusive
+des tribunaux de France, et sera regis par le droit francais.
+
+Les auteurs se reservent le droit de modifier cette licence a tout moment.
+Toute utilisation continue apres modification sera soumise aux nouveaux termes.
+
+================================================================================
+                              CONTACT
+================================================================================
+
+Pour toute question concernant cette licence ou pour signaler une violation :
+Email: [a completer par l'auteur]
+GitHub: https://github.com/viking76/TensorFlow_Ubuntu_24.04_AVX2_Build
+
+================================================================================
